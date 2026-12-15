@@ -1,0 +1,15 @@
+ISI ZIP MODEL BiLSTM V4
+bilstm_final.tflite      model untuk aplikasi Flutter & uji laptop
+bilstm_final.keras       model Keras (cadangan)
+bobot_terbaik.weights.h5 bobot terbaik saat training
+config_model.json        urutan fitur, mean/std standarisasi, window, pembagian data
+labels.txt               urutan 10 kelas (indeks output model)
+contoh_uji_flutter.json  contoh input & output untuk mengecek hasil di Flutter sama dengan Colab
+hasil_evaluasi.txt       akurasi, Macro F1, classification report, per sudut & per sesi
+confusion_matrix.png     gambar untuk Bab 4
+grafik_training.png      grafik loss & akurasi untuk Bab 4
+benar_salah_per_kelas.png  jumlah prediksi benar & salah per kelas (data uji)
+history_training.json    angka per epoch
+anotasi_hasil.csv        anotasi mulai gerakan yang dipakai saat training
+
+Uji laptop: ekstrak isi zip ini ke folder Skripsi_sholat/model_final/

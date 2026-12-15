@@ -1,0 +1,22 @@
+# Lingkungan Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Video dan gambar subjek (privasi, tidak dipublikasikan)
+video/
+Dataset/
+frame_gagal/
+failed_frames/
+failed_frames_holistic/
+*.MOV
+*.mov
+*.mp4
+*.avi
+
+# Cache dan pengaturan lokal
+suara_cache/
+.vscode/
+.ipynb_checkpoints/
+*.zip

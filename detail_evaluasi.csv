@@ -1,0 +1,41 @@
+rakaat,gerakan,ke,evaluasi,kamera,rasio_bahu,kriteria,berlaku_kamera,agregat,nilai,ideal,frame,frame_ada_data,hasil
+1,Duduk_Diantara_Dua_Sujud,1,BENAR,depan,0.615,badan,samping,median,,<= 25°,41,41,dilewati (hanya untuk kamera samping)
+1,Duduk_Diantara_Dua_Sujud,1,BENAR,depan,0.615,tangan_lutut,semua,median,0.36,<= 0.85,41,41,LOLOS
+1,I_tidal,1,BENAR,samping,0.488,badan,samping,median,4.291,<= 15°,36,36,LOLOS
+1,I_tidal,1,BENAR,samping,0.488,kepala_pinggul,depan,median,,<= -1.10,36,36,dilewati (hanya untuk kamera depan)
+1,I_tidal,1,BENAR,samping,0.488,lutut,samping,median,176.04,>= 160°,36,36,LOLOS
+1,Qiyam,1,BENAR,samping,0.464,tangan_bahu,semua,median,-0.449,-0.75 - -0.05,94,94,LOLOS
+1,Qiyam,1,BENAR,samping,0.464,tangan_jarak,depan,median,,<= 0.45,94,94,dilewati (hanya untuk kamera depan)
+1,Qiyam,1,BENAR,samping,0.464,badan,samping,median,1.38,<= 15°,94,94,LOLOS
+1,Rukuk,1,BENAR,depan,0.694,badan,samping,median,,25° - 105°,75,75,dilewati (hanya untuk kamera samping)
+1,Rukuk,1,BENAR,depan,0.694,kepala_pinggul,depan,median,-0.346,>= -1.05,75,75,LOLOS
+1,Rukuk,1,BENAR,depan,0.694,tangan_lutut,semua,median,0.322,<= 1.00,75,75,LOLOS
+1,Sujud,1,BENAR,depan,0.671,kepala_pinggul,semua,median,1.081,>= -0.10,53,53,LOLOS
+1,Sujud,1,BENAR,depan,0.671,tangan_lantai,semua,median,0.258,>= -0.10,53,53,LOLOS
+1,Sujud,1,BENAR,depan,0.671,lutut,samping,median,,<= 130°,53,53,dilewati (hanya untuk kamera samping)
+1,Sujud,2,BENAR,depan,0.64,kepala_pinggul,semua,median,0.921,>= -0.10,49,49,LOLOS
+1,Sujud,2,BENAR,depan,0.64,tangan_lantai,semua,median,0.333,>= -0.10,49,49,LOLOS
+1,Sujud,2,BENAR,depan,0.64,lutut,samping,median,,<= 130°,49,49,dilewati (hanya untuk kamera samping)
+1,Takbiratul_Ihram,1,BENAR,samping,0.466,tangan_bahu,semua,p90,0.031,>= -0.35,23,23,LOLOS
+1,Takbiratul_Ihram,1,BENAR,samping,0.466,tangan_atas_hidung,semua,median,-0.637,<= 0.30,23,23,LOLOS
+2,Duduk_Diantara_Dua_Sujud,1,BENAR,samping,0.579,badan,samping,median,7.311,<= 25°,48,48,LOLOS
+2,Duduk_Diantara_Dua_Sujud,1,BENAR,samping,0.579,tangan_lutut,semua,median,0.435,<= 0.85,48,48,LOLOS
+2,I_tidal,1,BENAR,samping,0.458,badan,samping,median,4.818,<= 15°,29,29,LOLOS
+2,I_tidal,1,BENAR,samping,0.458,kepala_pinggul,depan,median,,<= -1.10,29,29,dilewati (hanya untuk kamera depan)
+2,I_tidal,1,BENAR,samping,0.458,lutut,samping,median,178.694,>= 160°,29,29,LOLOS
+2,Qiyam,1,BENAR,samping,0.459,tangan_bahu,semua,median,-0.442,-0.75 - -0.05,60,60,LOLOS
+2,Qiyam,1,BENAR,samping,0.459,tangan_jarak,depan,median,,<= 0.45,60,60,dilewati (hanya untuk kamera depan)
+2,Qiyam,1,BENAR,samping,0.459,badan,samping,median,2.212,<= 15°,60,60,LOLOS
+2,Qunut,1,BENAR,samping,0.55,tangan_bahu,semua,p90,-0.11,>= -0.50,83,83,LOLOS
+2,Rukuk,1,BENAR,depan,0.692,badan,samping,median,,25° - 105°,59,59,dilewati (hanya untuk kamera samping)
+2,Rukuk,1,BENAR,depan,0.692,kepala_pinggul,depan,median,-0.323,>= -1.05,59,59,LOLOS
+2,Rukuk,1,BENAR,depan,0.692,tangan_lutut,semua,median,0.329,<= 1.00,59,59,LOLOS
+2,Salam,1,BENAR,-,,toleh_kanan_kiri,semua,jumlah frame,"sisi 1: 29, sisi 2: 7",kedua sisi >= 4 frame (ambang 0.025),190,190,LOLOS
+2,Sujud,1,BENAR,depan,0.663,kepala_pinggul,semua,median,0.934,>= -0.10,44,44,LOLOS
+2,Sujud,1,BENAR,depan,0.663,tangan_lantai,semua,median,0.3,>= -0.10,44,44,LOLOS
+2,Sujud,1,BENAR,depan,0.663,lutut,samping,median,,<= 130°,44,44,dilewati (hanya untuk kamera samping)
+2,Sujud,2,BENAR,samping,0.586,kepala_pinggul,semua,median,1.048,>= -0.10,60,60,LOLOS
+2,Sujud,2,BENAR,samping,0.586,tangan_lantai,semua,median,0.278,>= -0.10,60,60,LOLOS
+2,Sujud,2,BENAR,samping,0.586,lutut,samping,median,52.854,<= 130°,60,60,LOLOS
+2,Tahyat_Akhir,1,BENAR,samping,0.562,miring_bahu,depan,median,,>= 0.05,167,167,dilewati (hanya untuk kamera depan)
+2,Tahyat_Akhir,1,BENAR,samping,0.562,telunjuk,semua,p90,0.411,>= 0.25,167,167,LOLOS

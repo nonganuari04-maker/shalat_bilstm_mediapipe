@@ -1,0 +1,36 @@
+Model: BiLSTM_64_32 (LSTM [64, 32], Dense 64, Dropout 0.4), epoch terbaik 4
+Fitur telunjuk dari Hand Landmarker: YA
+Pembagian data: latih [3, 4, 5, 6] | validasi [2] | uji [1]
+Window 15 frame (1.0 detik), fitur 151 per frame
+Jumlah window: latih 1097 (setelah augmentasi 3624), validasi 593, uji 792
+
+HASIL
+  Validasi  : akurasi 67.28% | Macro F1 0.6603
+  Uji       : akurasi 67.80% | Macro F1 0.6731
+  Uji halus : akurasi 68.06% | Macro F1 0.6789  (rata-rata 3 window terakhir)
+
+Classification report data uji (per window):
+                          precision    recall  f1-score   support
+
+Duduk_Diantara_Dua_Sujud     0.4043    0.6333    0.4935        30
+                 I_tidal     1.0000    1.0000    1.0000        31
+                   Qiyam     0.7376    1.0000    0.8490       104
+                   Qunut     0.9145    0.7329    0.8137       146
+                   Rukuk     1.0000    0.8548    0.9217        62
+                   Salam     0.5775    0.3565    0.4409       115
+                   Sujud     0.5462    1.0000    0.7065        65
+            Tahyat_Akhir     0.5753    0.5563    0.5657       151
+             Tahyat_Awal     0.3333    0.2321    0.2737        56
+        Takbiratul_Ihram     0.7143    0.6250    0.6667        32
+
+                accuracy                         0.6780       792
+               macro avg     0.6803    0.6991    0.6731       792
+            weighted avg     0.6890    0.6780    0.6676       792
+
+Akurasi per sudut kamera (data uji):
+  depan: 66.67% (258 window)
+  kanan: 60.73% (275 window)
+  kiri: 76.45% (259 window)
+Akurasi per sesi rekaman (data uji):
+  sesi 1: 66.39% (485 window)
+  sesi 2: 70.03% (307 window)

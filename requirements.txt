@@ -1,0 +1,14 @@
+# Ekstraksi landmark dan uji realtime di laptop
+mediapipe>=0.10.14
+opencv-python
+numpy
+tensorflow>=2.16
+
+# Pelatihan dan evaluasi (sudah tersedia di Google Colab)
+scikit-learn
+matplotlib
+
+# Opsional: teguran suara bahasa Indonesia (Mode Pembelajaran) di uji_realtime_laptop.py
+pyttsx3
+gTTS
+playsound3
